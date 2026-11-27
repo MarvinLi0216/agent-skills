@@ -27,7 +27,7 @@ lark-cli config init
 ## 安装
 
 ```bash
-npx skills add MarvinLi0216/claude-skills --skill lark-doc
+npx skills add MarvinLi0216/agent-skills --skill lark-doc
 ```
 
 ## 内置样式规范

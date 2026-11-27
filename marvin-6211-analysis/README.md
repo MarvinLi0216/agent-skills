@@ -9,13 +9,13 @@ Claude Code：
 ```bash
 /bin/mkdir -p ~/.claude/skills/marvin-6211-analysis
 /usr/bin/curl -o ~/.claude/skills/marvin-6211-analysis/SKILL.md \
-  https://raw.githubusercontent.com/MarvinLi0216/claude-skills/master/marvin-6211-analysis/SKILL.md
+  https://raw.githubusercontent.com/MarvinLi0216/agent-skills/master/marvin-6211-analysis/SKILL.md
 ```
 
 Codex（推荐保留 Git 工作副本，便于迭代）：
 
 ```bash
-/usr/bin/git clone git@github.com:MarvinLi0216/claude-skills.git ~/Documents/Codex/claude-skills
+/usr/bin/git clone git@github.com:MarvinLi0216/agent-skills.git ~/Documents/Codex/claude-skills
 /bin/ln -s ~/Documents/Codex/claude-skills/marvin-6211-analysis ~/.codex/skills/marvin-6211-analysis
 ```
 
